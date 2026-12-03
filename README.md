@@ -16,6 +16,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 * [DebutPin](https://debutpin.com) – Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 * [DevHunt](https://devhunt.org) – Launch platform for developer tools and open-source software.
 * [Fazier](https://fazier.com) – Daily product launches and community boards.
+* [Findstack](https://www.findstack.com) – Software directory for comparing SaaS and AI tools, with free product submissions.
 * [Launching Next](https://www.launchingnext.com) – Curated directory of new startup ideas and launches.
 * [Microlaunch](https://microlaunch.net) – Launchpad and community for micro-SaaS and indie tools.
 * [Peerlist](https://peerlist.io) – Professional network for builders with product launching features.
