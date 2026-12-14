@@ -33,6 +33,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 * [AIxploria](https://www.aixploria.com) – Massive directory tracking thousands of AI tools categorized by use case.
 * [Future Tools](https://www.futuretools.io) – Curated directory highlighting innovative and emerging AI platforms.
 * [Futurepedia](https://www.futurepedia.io) – One of the largest directories for AI software and applications.
+* [Noetio AI Marketing Tools](https://noetio.com/ai-marketing-tools) – Curated directory of AI marketing tools with vendor-sourced prices and free submission.
 * [Public Prompts](https://www.publicprompts.art/) – AI tools directory with categorized browsing and paid reviewed owner submissions.
 * [There's An AI For That](https://theresanaiforthat.com) – Comprehensive task-based database of AI tools.
 * [Toolify.ai](https://toolify.ai) – AI application tracker and directory analyzing traffic and trends.
