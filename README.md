@@ -31,6 +31,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 
 * [Add AI Directory](https://www.addaidirectory.com) – A curated directory of AI agents organized by category.
 * [AIxploria](https://www.aixploria.com) – Massive directory tracking thousands of AI tools categorized by use case.
+* [AllAITools](https://allaitools.app) – Curated directory of 100+ AI tools across 18 categories with free editor-reviewed submissions.
 * [Future Tools](https://www.futuretools.io) – Curated directory highlighting innovative and emerging AI platforms.
 * [Futurepedia](https://www.futurepedia.io) – One of the largest directories for AI software and applications.
 * [Public Prompts](https://www.publicprompts.art/) – AI tools directory with categorized browsing and paid reviewed owner submissions.
