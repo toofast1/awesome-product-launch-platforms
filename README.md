@@ -16,12 +16,15 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 * [DebutPin](https://debutpin.com) – Free launch platform for indie makers to ship products, get voted, and collect permanent pins.
 * [DevHunt](https://devhunt.org) – Launch platform for developer tools and open-source software.
 * [Fazier](https://fazier.com) – Daily product launches and community boards.
+* [Hawk Startup](https://hawkstartup.com) – Startup directory with paid, human-reviewed listings: a permanent page with a dofollow link, live within 24 hours.
 * [Launching Next](https://www.launchingnext.com) – Curated directory of new startup ideas and launches.
 * [Microlaunch](https://microlaunch.net) – Launchpad and community for micro-SaaS and indie tools.
 * [Peerlist](https://peerlist.io) – Professional network for builders with product launching features.
+* [Penguin Startup](https://penguinstartup.com) – Startup directory with daily launches and free, human-reviewed listings (dofollow link with a badge on your homepage).
 * [Product Hunt](https://www.producthunt.com) – Daily leaderboard for new tech products and apps.
 * [SaaSHub](https://www.saashub.com) – Software alternative marketplace and discovery platform.
 * [ScrollLaunch](https://www.scrolllaunch.com) – Weekly launch board and startup directory.
+* [SecTools.dev](https://sectools.dev) – Directory of security tools, open-source and commercial, with free, human-reviewed listings.
 * [StarTap](https://startap.cc) – Free startup directory with project pages, category browsing, and a 3D clicker game.
 * [Startup Base](https://startupbase.io) – Platform to discover and share new startups.
 * [Startup Stash](https://startupstash.com) – Curated directory of tools and resources for startups.
@@ -30,6 +33,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 ## AI Directories
 
 * [Add AI Directory](https://www.addaidirectory.com) – A curated directory of AI agents organized by category.
+* [AI Services Index](https://aiservicesindex.com) – Categorized directory of AI tools and services with free, human-reviewed listings.
 * [AIxploria](https://www.aixploria.com) – Massive directory tracking thousands of AI tools categorized by use case.
 * [Future Tools](https://www.futuretools.io) – Curated directory highlighting innovative and emerging AI platforms.
 * [Futurepedia](https://www.futurepedia.io) – One of the largest directories for AI software and applications.
