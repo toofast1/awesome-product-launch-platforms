@@ -35,6 +35,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 * [Futurepedia](https://www.futurepedia.io) – One of the largest directories for AI software and applications.
 * [Public Prompts](https://www.publicprompts.art/) – AI tools directory with categorized browsing and paid reviewed owner submissions.
 * [There's An AI For That](https://theresanaiforthat.com) – Comprehensive task-based database of AI tools.
+* [Tool Index](https://toolindex.net/submit) – Curated directory of AI tools, SaaS and developer software.
 * [Toolify.ai](https://toolify.ai) – AI application tracker and directory analyzing traffic and trends.
 
 ## Communities, Forums & Social Boards
