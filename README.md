@@ -25,6 +25,7 @@ A curated list of places to launch, promote, and share your startup, SaaS, AI to
 * [StarTap](https://startap.cc) – Free startup directory with project pages, category browsing, and a 3D clicker game.
 * [Startup Base](https://startupbase.io) – Platform to discover and share new startups.
 * [Startup Stash](https://startupstash.com) – Curated directory of tools and resources for startups.
+* [SwipeToLaunch](https://swipetolaunch.com) – Launch directory where people vote on new startups and apps by swiping.
 * [Uneed](https://www.uneed.best) – Curated directory for web tools and apps.
 
 ## AI Directories
